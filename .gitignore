@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+uploads/
+data/
+data_seg/
+data_stitching_seg/
+raw/
+external_datasets/
+*.pt
+*.pth
+results.csv
+.idea/
