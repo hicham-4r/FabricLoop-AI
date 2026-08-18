@@ -1,5 +1,15 @@
 # FabricLoop AI
 
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?logo=fastapi)
+![YOLO](https://img.shields.io/badge/YOLO-Ultralytics-111F68?logo=yolo)
+![PySide6](https://img.shields.io/badge/PySide6-Qt-green?logo=qt)
+![Ollama](https://img.shields.io/badge/Ollama-Llama%203-black)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-AI-purple)
+![AI](https://img.shields.io/badge/Artificial%20Intelligence-Project-orange)
+![Last Commit](https://img.shields.io/github/last-commit/hicham-4r/FabricLoop-AI)
+
+
 FabricLoop AI is an AI-powered textile quality inspection system for detecting sewing and fabric defects using computer vision and YOLO segmentation.
 
 ## Features
