@@ -89,3 +89,9 @@ FabricLoop AI demonstrates how artificial intelligence and computer vision can i
 ## Development Status
 
 The project is under active development.
+
+## Model Setup
+
+Place the trained YOLO segmentation model at `models/best.pt` before starting the application.
+
+You can alternatively define the `FABRICLOOP_MODEL_PATH` environment variable to use a model from another location.
