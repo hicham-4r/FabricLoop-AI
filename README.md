@@ -1,0 +1,91 @@
+# FabricLoop AI
+
+FabricLoop AI is an AI-powered textile quality inspection system for detecting sewing and fabric defects using computer vision and YOLO segmentation.
+
+## Features
+
+- Textile defect detection and segmentation
+- YOLO computer vision
+- Automatic severity scoring
+- Quality-control decision support
+- AI recommendations using Ollama
+- FastAPI backend
+- PySide6 desktop interface
+- SQLite inspection history
+- Live image processing
+
+## Technologies
+
+- Python
+- Ultralytics YOLO
+- OpenCV
+- FastAPI
+- PySide6
+- SQLite
+- Ollama
+- Llama 3
+- NumPy
+- PyTorch
+
+## Project Structure
+
+FabricLoop-AI/
+- app/
+- scripts/training/
+- requirements.txt
+- ui.spec
+- README.md
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/hicham-4r/FabricLoop-AI.git
+
+cd FabricLoop-AI
+
+Create a virtual environment:
+
+python -m venv .venv
+
+.venv\Scripts\activate
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+## Running the Backend
+
+uvicorn app.main:app --reload
+
+Backend:
+
+http://127.0.0.1:8000
+
+## Running the Desktop Interface
+
+Start the backend first, then:
+
+python -m app.ui
+
+## Ollama
+
+FabricLoop AI uses Ollama with the Llama 3 model to generate quality-control recommendations.
+
+Make sure Ollama is installed and running before using AI recommendations.
+
+## Model Training
+
+Training utilities are located in:
+
+scripts/training/
+
+The repository does not store datasets, training runs, or trained model weights.
+
+## Purpose
+
+FabricLoop AI demonstrates how artificial intelligence and computer vision can improve textile quality control through automatic defect detection, severity assessment, decision support, and AI-generated recommendations.
+
+## Development Status
+
+The project is under active development.

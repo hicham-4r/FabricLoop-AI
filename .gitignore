@@ -1,14 +1,47 @@
+# Python
 .venv/
+venv/
 __pycache__/
-*.pyc
-runs/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+
+# Local runtime data
 uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# ML datasets
 data/
 data_seg/
 data_stitching_seg/
 raw/
 external_datasets/
+
+# ML training outputs
+runs/
+models/
+results.csv
+
+# Model weights
 *.pt
 *.pth
-results.csv
-.idea/
+*.onnx
+
+# Build / packaging output
+build/
+dist/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
