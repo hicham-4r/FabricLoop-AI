@@ -1,4 +1,4 @@
-# FabricLoop AI
+# FabricLoop AI (A HACKATHON PROJECT)
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?logo=fastapi)
