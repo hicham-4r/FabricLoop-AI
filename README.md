@@ -20,7 +20,8 @@ FabricLoop AI is an AI-powered textile quality inspection system for detecting s
 - Quality-control decision support
 - AI recommendations using Ollama
 - FastAPI backend
-- PySide6 desktop interface
+- PySide6 desktop client
+- Flutter Android mobile client
 - SQLite inspection history
 - Live image processing
 
