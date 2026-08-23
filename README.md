@@ -143,3 +143,10 @@ The project is under active development.
 Place the trained YOLO segmentation model at `models/best.pt` before starting the application.
 
 You can alternatively define the `FABRICLOOP_MODEL_PATH` environment variable to use a model from another location.
+
+## Copyright
+
+© 2026 Hicham Boutayeb. All rights reserved.
+
+This repository and all associated source code, models, documentation, designs, interfaces, and other project materials are the intellectual property of Hicham Boutayeb and are provided solely for viewing, educational reference, and project evaluation. No part of this project may be copied, modified, reproduced, redistributed, published, deployed, incorporated into another project, or used for commercial or non-commercial purposes without prior written permission from the copyright owner. Unauthorized use of this project or any of its components is strictly prohibited.
+
