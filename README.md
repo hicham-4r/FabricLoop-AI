@@ -40,12 +40,49 @@ FabricLoop AI is an AI-powered textile quality inspection system for detecting s
 
 ## Project Structure
 
+```text
 FabricLoop-AI/
-- app/
-- scripts/training/
-- requirements.txt
-- ui.spec
-- README.md
+│
+├── app/                           # FastAPI backend + PySide6 desktop client
+│   ├── __init__.py
+│   ├── database.py
+│   ├── decision.py
+│   ├── detector.py
+│   ├── llm.py
+│   ├── main.py
+│   ├── scorer.py
+│   └── ui.py
+│
+├── mobile/                        # Flutter Android client
+│   ├── android/
+│   ├── lib/
+│   │   └── main.dart
+│   ├── test/
+│   ├── .gitignore
+│   ├── .metadata
+│   ├── analysis_options.yaml
+│   ├── pubspec.yaml
+│   ├── pubspec.lock
+│   └── README.md
+│
+├── scripts/
+│   └── training/                  # Dataset conversion and model training
+│       ├── convert_stitchingnet_to_yolo_seg.py
+│       └── train_stitching_seg.py
+│
+├── models/                        # Local YOLO weights, ignored by Git
+│   └── best.pt
+│
+├── .gitignore
+├── requirements.txt
+├── ui.spec
+└── README.md
+```
+
+* `app/` contains the FastAPI backend, detection and scoring logic, database layer, Ollama integration, and PySide6 desktop client.
+* `mobile/` contains the Flutter Android client.
+* `scripts/training/` contains dataset conversion and YOLO segmentation training utilities.
+* `models/` is a local-only directory for trained model weights and is intentionally excluded from Git.
 
 ## Installation
 
