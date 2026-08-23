@@ -45,3 +45,25 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android local configuration / secrets
+android/local.properties
+mobile/android/local.properties
+*.jks
+*.keystore
+key.properties
+
+# Android generated files
+mobile/android/.gradle/
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
