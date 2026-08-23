@@ -1,17 +1,27 @@
-# untitled
+# FabricLoop AI Mobile
 
-A new Flutter project.
+Flutter Android client for **FabricLoop AI**, an AI-powered textile quality inspection system.
 
-## Getting Started
+The mobile application is designed to communicate with the FabricLoop AI FastAPI backend and provide access to textile defect inspection features from an Android device.
 
-This project is a starting point for a Flutter application.
+## Technologies
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter
+- Dart
+- Android
+- REST API
+- FabricLoop AI FastAPI Backend
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Backend Connection
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The mobile application communicates with the FabricLoop AI backend over the local network.
+
+The backend address depends on the environment where the application is running and should be configured for the target machine or network.
+
+For local development, start the FabricLoop AI backend separately before using features that require API communication.
+
+## Main Project
+
+For the complete AI system, backend, model-training utilities, and desktop application, see the main repository:
+
+[FabricLoop AI](https://github.com/hicham-4r/FabricLoop-AI)
